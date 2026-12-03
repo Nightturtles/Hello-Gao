@@ -2,6 +2,7 @@
  "capital_per_pick": 100000.0,
  "created_utc": "2026-10-28T23:33:00Z",
  "end": "2026-12-02",
+ "finished_utc": "2026-12-03T21:08:14Z",
  "picks": [
   {
    "backtest": {
@@ -221,6 +222,6 @@
  ],
  "picks_source": "sim/picks.json",
  "start": "2026-11-02",
- "status": "running",
+ "status": "finished",
  "version": 1
 }

@@ -2,28 +2,28 @@
 
 # Paper-trading summary
 
-_Generated 2026-12-02T16:59:14Z (UTC)._
+_Generated 2026-12-03T21:08:14Z (UTC)._
 
-**Status: running** · start 2026-11-02 · end 2026-12-02 · capital $100,000 per pick ($500,000 total)
-Latest daily report: [2026-12-01](daily/2026-12-01.md)
+**Status: finished** · start 2026-11-02 · end 2026-12-02 · capital $100,000 per pick ($500,000 total)
+Latest daily report: [2026-12-02](daily/2026-12-02.md)
 
 ## Per pick
 
 | Pick | Pair · rule | Last processed | Equity | Cumulative return | Max drawdown | Trades opened / closed | State | Order queued |
 |---|---|---|---|---|---|---|---|---|
-| pick_1 | NTR/DE · coint_ols | 2026-12-01 | $100,000 | +0.00% | 0.00% | 0 (+0 carried) / 0 | flat | none |
-| pick_2 | RRC/CRK · rotation | 2026-12-01 | $102,976 | +2.98% | -6.54% | 0 (+1 carried) / 0 | long A / short B | none |
-| pick_3 | SLV/SILJ · leadlag | 2026-12-01 | $107,742 | +7.74% | -2.59% | 2 (+1 carried) / 2 | short A / long B | none |
-| pick_4 | YPF/VIST · leadlag | 2026-12-01 | $96,009 | -3.99% | -5.54% | 2 (+0 carried) / 2 | flat | none |
-| pick_5 | ET/EPD · coint_ols | 2026-12-01 | $99,577 | -0.42% | -1.60% | 2 (+0 carried) / 1 | long A / short B | none |
-| **Combined** | 5 sub-portfolios | 2026-12-01 | $506,304 | +1.26% | -1.38% |  |  |  |
+| pick_1 | NTR/DE · coint_ols | 2026-12-02 | $100,000 | +0.00% | 0.00% | 0 (+0 carried) / 0 | flat | none |
+| pick_2 | RRC/CRK · rotation | 2026-12-02 | $103,091 | +3.09% | -6.54% | 0 (+1 carried) / 0 | long A / short B | none |
+| pick_3 | SLV/SILJ · leadlag | 2026-12-02 | $106,544 | +6.54% | -2.59% | 2 (+1 carried) / 2 | short A / long B | go flat — exit after 5d hold |
+| pick_4 | YPF/VIST · leadlag | 2026-12-02 | $96,009 | -3.99% | -5.54% | 2 (+0 carried) / 2 | flat | none |
+| pick_5 | ET/EPD · coint_ols | 2026-12-02 | $99,802 | -0.20% | -1.60% | 2 (+0 carried) / 1 | long A / short B | none |
+| **Combined** | 5 sub-portfolios | 2026-12-02 | $505,445 | +1.09% | -1.38% |  |  |  |
 
 ## Combined result vs SPY
 
 |  | Return since start | Max drawdown |
 |---|---|---|
-| Combined | +1.26% | -1.38% |
-| SPY (total return, to 2026-12-01) | -2.21% |  |
+| Combined | +1.09% | -1.38% |
+| SPY (total return, to 2026-12-02) | -2.23% |  |
 
 ## Daily combined equity
 
@@ -50,6 +50,7 @@ Latest daily report: [2026-12-01](daily/2026-12-01.md)
 | [2026-11-27](daily/2026-11-27.md) | $506,995 | +0.66% | +1.40% | -3.63% |
 | [2026-11-30](daily/2026-11-30.md) | $507,957 | +0.19% | +1.59% | -3.02% |
 | [2026-12-01](daily/2026-12-01.md) | $506,304 | -0.33% | +1.26% | -2.21% |
+| [2026-12-02](daily/2026-12-02.md) | $505,445 | -0.17% | +1.09% | -2.23% |
 
 ## Data issues (latest run)
 
